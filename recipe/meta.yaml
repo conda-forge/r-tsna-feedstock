@@ -3,7 +3,7 @@
 
 package:
   name: r-tsna
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: c1dd9e5596f42ba742a40ec8fff8d820d9c75674c1976401aee18356a2109074
 
 build:
-  number: 1
+  number: 2
   noarch: generic
   rpaths:
     - lib/R/lib/
